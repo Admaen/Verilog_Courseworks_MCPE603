@@ -1,0 +1,30 @@
+`timescale 1ns/1ps
+
+module testbench_cw1_counter;
+	// Setup clock
+	parameter clock_period = 20; // 50MHz period
+	reg test_clock;
+	always #(clock_period / 2) test_clock = ~test_clock;
+	
+	// Setup testbench signals
+	reg test_up;
+	reg test_load_data; // signal to trigger data loading
+	reg test_reset;
+	reg [N-1:0] test_input_data; // data for preloading
+	reg [N-1:0] test_output_data; // counter output data
+	
+	
+	// Initialize Device Under Test
+	parameter counter_bits = 16;// 16 bits as per classwork 1 requirements
+	n_bit_up_counter #(.N(16))
+		(
+			.clk(test_clock),
+			.up(test_up),
+			.reset(test_reset),
+			.load_data(test_load_data),
+			.input_data(test_input_data),
+			.output_data(test_output_data));
+			
+	
+	
+endmodule

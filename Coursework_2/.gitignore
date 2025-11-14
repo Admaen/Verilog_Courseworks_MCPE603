@@ -1,0 +1,11 @@
+Coursework_2_RAM.qpf
+Coursework_2_RAM.qsf
+Coursework_2_RAM.qws
+Coursework_2_RAM_nativelink_simulation.rpt
+c5_pin_model_dump.txt
+cw2_ram_testbench.v.bak
+db/
+incremental_db/
+output_files/
+simple_ram.v.bak
+simulation/

@@ -1,0 +1,14 @@
+.qsys_edit/
+Coursework_1.qpf
+Coursework_1.qsf
+Coursework_1.qws
+Coursework_1_TestBenchWaveform.vwf
+Coursework_1_nativelink_simulation.rpt
+blocky_tff.bdf
+c5_pin_model_dump.txt
+db/
+incremental_db/
+n_bit_up_counter.v.bak
+output_files/
+simulation/
+testbench_cw1_counter.v.bak
